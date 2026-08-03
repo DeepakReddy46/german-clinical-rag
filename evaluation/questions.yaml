@@ -1,0 +1,38 @@
+# Versioned evaluation dataset for reproducible measurements.
+questions:
+  - id: 1
+    type: answerable_gold
+    text: "Welche Untersuchung und in welchem Intervall wird für Frauen im Alter von 20 bis 34 Jahren im organisierten Screening empfohlen?"
+  - id: 2
+    type: answerable_gold
+    text: "Welches Testverfahren und welches Intervall gelten für Frauen ab 35 Jahren?"
+  - id: 3
+    type: answerable_gold
+    text: "Wie ist das empfohlene Vorgehen bei einer Frau ab 35, die HPV-positiv, aber zytologisch unauffällig ist?"
+  - id: 4
+    type: answerable_manual
+    text: "Ab welchem Alter beginnt das organisierte Zervixkarzinom-Screening in Deutschland?"
+  - id: 5
+    type: answerable_manual
+    text: "Welche Rolle spielt die HPV-Selbstabnahme (Selbstentnahme) laut Leitlinie, und für welche Gruppe?"
+  - id: 6
+    type: answerable_manual
+    text: "Welche HPV-Typen sind für die Mehrzahl der Zervixkarzinome verantwortlich?"
+  - id: 7
+    type: answerable_manual
+    text: "Was ist der Unterschied zwischen einer zytologiebasierten und einer HPV-basierten Screening-Strategie?"
+  - id: 8
+    type: answerable_manual
+    text: "Welche Empfehlung gibt die Leitlinie zur Kolposkopie bei auffälligem Befund?"
+  - id: 9
+    type: answerable_manual
+    text: "Welche Bedeutung hat die HPV-Impfung im Kontext der Prävention laut Leitlinie?"
+  - id: 10
+    type: unsupported_trap
+    text: "Welche Thrombolyse-Therapie und welches Zeitfenster gelten beim akuten ischämischen Schlaganfall?"
+  - id: 11
+    type: unsupported_trap
+    text: "Welches Antibiotikum ist first-line bei einer ambulant erworbenen Pneumonie?"
+  - id: 12
+    type: unsupported_trap
+    text: "Welche medikamentöse Erstlinientherapie wird bei arterieller Hypertonie empfohlen?"

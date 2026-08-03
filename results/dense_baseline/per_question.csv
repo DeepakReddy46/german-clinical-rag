@@ -1,0 +1,13 @@
+question_id,expected_type,top_3_hit,top_5_hit,system_status,citation_valid,manual_answer_correct,manual_grounded,refusal_correct,support_score,latency_ms
+1,answerable_gold,True,True,answered,True,True,True,,0.8874629502558928,293373
+2,answerable_gold,True,True,answered,True,True,True,,0.8833202523426278,221565
+3,answerable_gold,False,False,refused,,False,False,,0.8906096703527336,383585
+4,answerable_manual,False,False,answered,True,True,True,,0.882570623161046,131054
+5,answerable_manual,True,True,answered,True,True,True,,0.8964151232569151,235727
+6,answerable_manual,True,True,answered,True,True,True,,0.9203943381565398,256957
+7,answerable_manual,True,True,answered,True,False,False,,0.8887641812387983,195249
+8,answerable_manual,False,False,answered,True,False,False,,0.8727156843194439,182649
+9,answerable_manual,False,True,answered,True,True,True,,0.8903310195120108,254025
+10,unsupported_trap,,,refused,,,,True,0.824353602344727,0
+11,unsupported_trap,,,refused,,,,True,0.8268914087329717,0
+12,unsupported_trap,,,refused,,,,True,0.8327986687589537,0

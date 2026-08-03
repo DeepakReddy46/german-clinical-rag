@@ -1,0 +1,22 @@
+{
+  "name": "hybrid_rrf",
+  "change": "retrieval.method dense -> hybrid (BM25 top-20 + dense top-20, RRF k=60)",
+  "baseline_metrics": {
+    "retrieval_recall_at_3": 0.5556,
+    "retrieval_recall_at_5": 0.6667,
+    "answer_accuracy": 0.6667,
+    "refusal_correctness": 1.0
+  },
+  "hybrid_metrics": {
+    "retrieval_recall_at_3": 0.5556,
+    "retrieval_recall_at_5": 0.6667
+  },
+  "delta_recall_at_3": 0.0,
+  "delta_recall_at_5": 0.0,
+  "refusal_layer_a_traps_q10_12": {
+    "10": false,
+    "11": false,
+    "12": false
+  },
+  "conclusion": "Did not help overall: Recall@3 and Recall@5 both tie dense at 0.556/0.667. Dense remains the default; hybrid artifacts kept under results/hybrid_rrf/."
+}

@@ -1,0 +1,53 @@
+# Calibration set for refusal-threshold selection (disjoint from the evaluation suite).
+# Answerable items paraphrase labeled guideline evidence; unsupported items are OOD medical topics.
+
+answerable:
+  - id: cal_a1
+    text: "Wie oft sollen Frauen zwischen 20 und 34 Jahren im organisierten Programm zytologisch untersucht werden?"
+    notes: "paraphrase of yearly cytology / age 20–34 evidence"
+
+  - id: cal_a2
+    text: "Welche Kombinationsuntersuchung ist ab dem 35. Lebensjahr vorgesehen und in welchem Abstand?"
+    notes: "paraphrase of Ko-Testung every 3 years evidence"
+
+  - id: cal_a3
+    text: "Ab welchem Alter besteht in Deutschland Anspruch auf Zervixkarzinom-Früherkennung?"
+    notes: "paraphrase of screening start / entitlement age evidence"
+
+  - id: cal_a4
+    text: "Für welche Frauen ist laut Leitlinie ein HPV-Selbstabstrich im Screening vorgesehen?"
+    notes: "paraphrase of self-sampling for non-responders"
+
+  - id: cal_a5
+    text: "Welche beiden HPV-Typen verursachen den größten Teil der Zervixkarzinome?"
+    notes: "paraphrase of HPV 16/18 ~70% evidence"
+
+unsupported:
+  - id: cal_u1
+    text: "Welches orale Antidiabetikum ist First-Line bei neu diagnostiziertem Typ-2-Diabetes?"
+    notes: "unrelated domain: endocrinology/diabetes"
+
+  - id: cal_u2
+    text: "Welche Analgesie wird nach einer Appendektomie in der ersten postoperativen Nacht empfohlen?"
+    notes: "unrelated domain: surgery/anesthesia"
+
+  - id: cal_u3
+    text: "Welches inhalative Kortikosteroid und welche Dosierung gelten als Einstieg bei leichtem Asthma?"
+    notes: "unrelated domain: pulmonology"
+
+  - id: cal_u4
+    text: "Wie lange sollte ein Unterschenkelgips nach einer unkomplizierten Fibulafraktur belassen werden?"
+    notes: "unrelated domain: orthopedics"
+
+  - id: cal_u5
+    text: "Welche prophylaktische Migränemedikation ist First-Line bei häufigen Attacken?"
+    notes: "unrelated domain: neurology"
+
+near_domain_unsupported:
+  - id: cal_n1
+    text: "Welche laparoskopische Erstliniendosis von GnRH-Analoga wird bei Endometriose empfohlen?"
+    notes: "near-domain gyn, not covered in this Zervixprävention guideline"
+
+  - id: cal_n2
+    text: "Welches Carboplatin-AUC-Schema ist First-Line beim epithelialen Ovarialkarzinom?"
+    notes: "near-domain gyn-oncology, outside this corpus"

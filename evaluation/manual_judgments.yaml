@@ -1,0 +1,48 @@
+# Manual answer judgments for the dense baseline (questions 1–9).
+# Pass requires factual correctness and grounding in retrieved evidence.
+
+judgments:
+  - question_id: 1
+    manual_answer_correct: true
+    manual_grounded: true
+    review_notes: "Correct yearly cytology for ages 20-34."
+
+  - question_id: 2
+    manual_answer_correct: true
+    manual_grounded: true
+    review_notes: "Correct Ko-Testung / combination testing every 3 years from age 35."
+
+  - question_id: 3
+    manual_answer_correct: false
+    manual_grounded: false
+    review_notes: "False refusal; verifier JSON parse failure on answerable discordant-management question."
+
+  - question_id: 4
+    manual_answer_correct: true
+    manual_grounded: true
+    review_notes: "Core answer correct: organized screening begins at 25; omits Germany age-20 entitlement nuance."
+
+  - question_id: 5
+    manual_answer_correct: true
+    manual_grounded: true
+    review_notes: "Correctly limits self-sampling to non-participants / irregular attenders."
+
+  - question_id: 6
+    manual_answer_correct: true
+    manual_grounded: true
+    review_notes: "HPV 16/18 responsible for ~60-70%; aligns with labeled evidence (incl. p.38)."
+
+  - question_id: 7
+    manual_answer_correct: false
+    manual_grounded: false
+    review_notes: "Inverts first/second-round CIN3+ comparison relative to labeled evidence."
+
+  - question_id: 8
+    manual_answer_correct: false
+    manual_grounded: false
+    review_notes: "Wrong pathway (group codes) vs gold LSIL/HR-HPV triage then timed colposcopy."
+
+  - question_id: 9
+    manual_answer_correct: true
+    manual_grounded: true
+    review_notes: "States primary-prevention vaccination role and STIKO-like age from 9 years."

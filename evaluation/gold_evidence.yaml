@@ -1,0 +1,200 @@
+# Gold evidence for answerable questions 1–9.
+# Labeled from the AWMF 015-027OL PDF / indexed chunks (not from model answers).
+# Hit rule: a retrieved chunk must contain the excerpt and overlap the page range.
+
+- question_id: 1
+  answerable: true
+  reference_answer_de: >-
+    Frauen im Alter von 20 bis 34 (bzw. unter 35) Jahren erhalten im organisierten
+    Screening eine jährliche zytologische Untersuchung (Pap). HPV-Testung ist in
+    dieser Altersgruppe nicht das primäre Screeningverfahren.
+  evidence:
+    - page_start: 73
+      page_end: 73
+      section: "7.5 Empfohlene zukünftige Forschungsschwerpunkte"
+      excerpt: >-
+        Frauen im Alter zwischen 20 und 35 Jahren haben weiterhin Anspruch auf eine
+        jährliche zytologische Untersuchung
+    - page_start: 78
+      page_end: 78
+      section: "8.2 Screeningintervalle"
+      excerpt: >-
+        In Deutschland haben Frauen zwischen 20 und 35 Jahren weiterhin einen Anspruch
+        auf ein zytologisches organisiertes Screening
+  notes: "reference_gold — verified against PDF/chunks"
+
+- question_id: 2
+  answerable: true
+  reference_answer_de: >-
+    Ab 35 Jahren wird statt der jährlichen Zytologie alle drei Jahre eine
+    Kombinationsuntersuchung (Ko-Testung: HPV-Test plus Zytologie) angeboten.
+  evidence:
+    - page_start: 73
+      page_end: 73
+      section: "7.5 Empfohlene zukünftige Forschungsschwerpunkte"
+      excerpt: >-
+        Frauen ab dem Alter von 35 Jahren sollen statt der derzeitigen jährlichen
+        zytologischen Untersuchung alle drei Jahre eine Kombinationsuntersuchung –
+        bestehend aus einem Test auf genitale Infektionen mit humanen Papillomaviren
+        (HPV) und einer zytologischen Untersuchung – angeboten werden
+    - page_start: 82
+      page_end: 82
+      section: "8.3 Screeningende"
+      excerpt: >-
+        Frauen ab dem Alter von 35 Jahren wird künftig statt der jährlichen
+        zytologischen Untersuchung alle 3 Jahre eine Kombinationsuntersuchung,
+        bestehend aus einem HPV-Test und einer zytologischen Untersuchung, angeboten
+  notes: "reference_gold — verified against PDF/chunks"
+
+- question_id: 3
+  answerable: true
+  reference_answer_de: >-
+    Bei diskordantem Befund (HPV-positiv / zytologisch unauffällig) wird die
+    Ko-Testung nach etwa 12 Monaten wiederholt; eine sofortige Kolposkopie allein
+    wegen dieses diskordanten Ergebnisses ist nicht vorgesehen. Bei persistierenden
+    Auffälligkeiten folgt die Überweisung/Abklärung (Kolposkopie).
+  evidence:
+    - page_start: 84
+      page_end: 84
+      section: "8.4 Übertragbarkeit der Studienergebnisse auf Deutschland"
+      excerpt: >-
+        Bei diskordanten Befunden wurden Zytologie/HPV-Test nach 12 Monaten
+        wiederholt, bei persistierenden Auffälligkeiten dann überwiesen oder bei
+        unauffälligen Befunden in die Screeningroutine überführt
+    - page_start: 84
+      page_end: 84
+      section: "8.4 Übertragbarkeit der Studienergebnisse auf Deutschland"
+      excerpt: >-
+        Seit 2011 erfolgt bei HPV positiven Befunden mit unauffälliger Zytologie die
+        Triage mit p16/Ki-67 Immunzytochemie
+  notes: "reference_gold — verified against WOLPHSCREEN/discordant-management passage"
+
+- question_id: 4
+  answerable: true
+  reference_answer_de: >-
+    Das organisierte Zervixkarzinom-Screening kann ab 25 Jahren beginnen; in
+    Deutschland haben Frauen ab 20 Jahren weiterhin Anspruch auf eine
+    Screeninguntersuchung gemäß Früherkennungsrichtlinie.
+  evidence:
+    - page_start: 77
+      page_end: 77
+      section: "8.1 Screeningbeginn"
+      excerpt: >-
+        Das organisierte Zervixkarzinomscreening kann bei Frauen ab 25 Jahren
+        beginnen. In Deutschland haben Frauen ab 20 Jahren weiterhin einen Anspruch
+        auf eine Screeninguntersuchung gemäß Früherkennungsrichtlinie
+    - page_start: 78
+      page_end: 78
+      section: "8.2 Screeningintervalle"
+      excerpt: >-
+        In Deutschland haben Frauen zwischen 20 und 35 Jahren weiterhin einen Anspruch
+        auf ein zytologisches organisiertes Screening
+  notes: "labeled from section 8.1 Screeningbeginn (+ KFE-RL entitlement age band)"
+
+- question_id: 5
+  answerable: true
+  reference_answer_de: >-
+    Die HPV-Selbstabnahme (Selbstabstrich) soll Frauen vorbehalten bleiben, die sich
+    nicht an der Krebsvorsorgeuntersuchung beteiligen (Non-Responderinnen).
+  evidence:
+    - page_start: 130
+      page_end: 130
+      section: "13.3 HPV-Selbstabnahme"
+      excerpt: >-
+        Der HPV-Selbstabstrich im Screening soll den Frauen vorbehalten bleiben, die
+        sich nicht an der Krebsvorsorgeuntersuchung beteiligen
+    - page_start: 129
+      page_end: 129
+      section: "13.3 HPV-Selbstabnahme"
+      excerpt: >-
+        Diesen Frauen (Non-Respondern) sollte daher die Möglichkeit zum Selbstabstrich
+        gegeben werden
+  notes: "labeled from section 13.3 HPV-Selbstabnahme"
+
+- question_id: 6
+  answerable: true
+  reference_answer_de: >-
+    HPV-Typen 16 und 18 sind allein bereits für etwa 70% aller Zervixkarzinome
+    verantwortlich.
+  evidence:
+    - page_start: 28
+      page_end: 28
+      section: "3.2 Virologie"
+      excerpt: >-
+        HPV-Typen 16 und 18 sind alleine bereits für 70% aller Zervixkarzinome
+        verantwortlich
+    - page_start: 38
+      page_end: 38
+      section: "4.2 Epidemiologie von zervikalen intraepithelialen Neoplasien und auffälligen zytologischen Befunden"
+      excerpt: >-
+        Die HPV-Typen 16 und 18 sind für 60 bis 70% aller Zervixkarzinome
+        verantwortlich
+  notes: >-
+    primary label from 3.2 Virologie; equivalent 16/18 dominance statement on p.38
+    also accepted for Recall@k
+
+- question_id: 7
+  answerable: true
+  reference_answer_de: >-
+    Beim HPV-basierten Screening werden in der ersten Runde mehr CIN 3+ gefunden als
+    mit Zytologie; in der zweiten Runde findet die alleinige Zytologie dann relativ
+    mehr CIN 3+, was für eine Schutzwirkung des HPV-Screenings sprechen kann. Die
+    Leitlinie vergleicht alleiniges bzw. kombiniertes HPV-Screening mit dem
+    zytologischen Screening.
+  evidence:
+    - page_start: 63
+      page_end: 63
+      section: "7.2 Vergleich des alleinigen oder mit Zytologie kombinierten HPV-Screenings mit dem zytologischen"
+      excerpt: >-
+        in einer ersten Screeningrunde eines HPVbasierten Screenings im Vergleich zur
+        Zytologie (6 RCTs) mehr –CIN 3+ gefunden werden
+    - page_start: 63
+      page_end: 63
+      section: "7.2 Vergleich des alleinigen oder mit Zytologie kombinierten HPV-Screenings mit dem zytologischen"
+      excerpt: >-
+        In der zweiten Screeningrunde werden dann mittels alleiniger Zytologie mehr
+        CIN 3+ Fälle identifiziert
+  notes: "labeled from section 7.2 comparative screening review"
+
+- question_id: 8
+  answerable: true
+  reference_answer_de: >-
+    Bei zytologischem Verdacht auf leichte Dysplasie (Pap IIID1 / LSIL) sollte eine
+    Abklärung mittels HR-HPV-Test in 6 Monaten erfolgen; ist dieser positiv, sollte
+    eine kolposkopische Abklärung innerhalb von 3 Monaten erfolgen.
+  evidence:
+    - page_start: 98
+      page_end: 98
+      section: "10.5 Welche Abklärungsmethoden sind geeignet bei auffälliger Zytologie"
+      excerpt: >-
+        Bei Befunden der Gruppe IIID1~ LSIL im organisierten zytologischen Screening
+        sollte eine Abklärung mittels HR-HPV-Test in 6 Monaten erfolgen. Ist dieser
+        HR-HPVTest positiv, sollte eine kolposkopische Abklärung innerhalb von 3 Monaten
+        erfolgen
+  notes: "labeled from section 10.5 colposcopy/abnormal cytology pathway"
+
+- question_id: 9
+  answerable: true
+  reference_answer_de: >-
+    Die HPV-Impfung ist die zentrale Maßnahme der primären Prävention des
+    Zervixkarzinoms; die STIKO empfiehlt die Impfung der Mädchen (empfohlenes
+    Impfalter u. a. ab 9 Jahren), ergänzt durch die S3-Leitlinie zur Impfprävention
+    HPV-assoziierter Neoplasien.
+  evidence:
+    - page_start: 42
+      page_end: 42
+      section: "5.1 Einleitung"
+      excerpt: >-
+        5. Primäre Prävention (HPV-Impfung)
+    - page_start: 42
+      page_end: 42
+      section: "5.1 Einleitung"
+      excerpt: >-
+        empfiehlt die STIKO die Impfung aller Mädchen im Alter von 9 bis 14 Jahren
+    - page_start: 49
+      page_end: 49
+      section: "5.6 Empfehlungen der Leitlinie „Impfprävention HPV-assoziierter Neoplasien“"
+      excerpt: >-
+        Eine Behandlung bereits bestehender CIN oder ICC mittels Impfung ist nicht
+        empfohlen, da eine Wirksamkeit nicht belegt ist
+  notes: "labeled from chapter 5 primary prevention / HPV vaccination"

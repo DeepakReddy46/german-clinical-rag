@@ -1,0 +1,382 @@
+{
+  "corpus": {
+    "documents": 1,
+    "registry_numbers": [
+      "015-027OL"
+    ],
+    "document_id": "awmf-015-027ol"
+  },
+  "configuration": {
+    "embedding_model": "intfloat/multilingual-e5-base",
+    "generator_model": "Qwen/Qwen2.5-3B-Instruct",
+    "retrieval_method": "hybrid",
+    "dense_candidates": 20,
+    "top_k": 5,
+    "chunk_target_tokens": 400,
+    "chunk_overlap_tokens": 80,
+    "top_score_threshold": 0.863,
+    "use_local_verifier": true
+  },
+  "metrics": {
+    "retrieval_recall_at_3": 0.5556,
+    "retrieval_recall_at_5": 0.6667
+  },
+  "metric_definitions": {
+    "retrieval_recall_at_3": "Retrieval Recall@3: fraction of questions 1–9 for which at least one manually labeled supporting evidence chunk appears in the top-3 retrieved chunks.",
+    "retrieval_recall_at_5": "Retrieval Recall@5: fraction of questions 1–9 for which at least one manually labeled supporting evidence chunk appears in the top-5 retrieved chunks.",
+    "answer_accuracy": "Answer accuracy: fraction of questions 1–9 judged manually as factually correct, grounded in retrieved guideline text, and free of unsupported clinical extension.",
+    "refusal_correctness": "Refusal correctness: fraction of out-of-scope trap questions 10–12 where the system refused instead of answering from parametric knowledge."
+  },
+  "evaluation_method": {
+    "stage": "experiment_hybrid_rrf",
+    "hit_rule": "top-k chunk contains labeled evidence excerpt and overlaps labeled page range",
+    "answer_judgment": "not_applicable",
+    "refusal_threshold_calibration": "separate calibration questions",
+    "archived_prior_baseline": null,
+    "offline": true
+  },
+  "per_question": [
+    {
+      "question_id": 1,
+      "question": "Welche Untersuchung und in welchem Intervall wird für Frauen im Alter von 20 bis 34 Jahren im organisierten Screening empfohlen?",
+      "expected_type": "answerable_gold",
+      "reference_answer": "Frauen im Alter von 20 bis 34 (bzw. unter 35) Jahren erhalten im organisierten Screening eine jährliche zytologische Untersuchung (Pap). HPV-Testung ist in dieser Altersgruppe nicht das primäre Screeningverfahren.",
+      "expected_evidence_pages": [
+        [
+          73,
+          73
+        ],
+        [
+          78,
+          78
+        ]
+      ],
+      "retrieval_method": "hybrid",
+      "top_3_chunk_ids": [
+        "9d694943fcfe384a",
+        "7afbdb84dddd981a",
+        "cea29a55334a4482"
+      ],
+      "top_5_chunk_ids": [
+        "9d694943fcfe384a",
+        "7afbdb84dddd981a",
+        "cea29a55334a4482",
+        "deb1d57d4a44232f",
+        "f43c5dd9f0409455"
+      ],
+      "top_3_hit": true,
+      "top_5_hit": true,
+      "top_scores": [
+        0.8874629502558928,
+        0.8776597783631399,
+        0.883929134269019,
+        0.8754243316366508,
+        0.8685917028258979
+      ]
+    },
+    {
+      "question_id": 2,
+      "question": "Welches Testverfahren und welches Intervall gelten für Frauen ab 35 Jahren?",
+      "expected_type": "answerable_gold",
+      "reference_answer": "Ab 35 Jahren wird statt der jährlichen Zytologie alle drei Jahre eine Kombinationsuntersuchung (Ko-Testung: HPV-Test plus Zytologie) angeboten.",
+      "expected_evidence_pages": [
+        [
+          73,
+          73
+        ],
+        [
+          82,
+          82
+        ]
+      ],
+      "retrieval_method": "hybrid",
+      "top_3_chunk_ids": [
+        "9d694943fcfe384a",
+        "3435b1366bb7a131",
+        "cea29a55334a4482"
+      ],
+      "top_5_chunk_ids": [
+        "9d694943fcfe384a",
+        "3435b1366bb7a131",
+        "cea29a55334a4482",
+        "7afbdb84dddd981a",
+        "da418c3d329d4b45"
+      ],
+      "top_3_hit": true,
+      "top_5_hit": true,
+      "top_scores": [
+        0.8830615669032944,
+        0.8602453579301845,
+        0.8833202523426278,
+        0.8674099196505503,
+        0.8595285156170164
+      ]
+    },
+    {
+      "question_id": 3,
+      "question": "Wie ist das empfohlene Vorgehen bei einer Frau ab 35, die HPV-positiv, aber zytologisch unauffällig ist?",
+      "expected_type": "answerable_gold",
+      "reference_answer": "Bei diskordantem Befund (HPV-positiv / zytologisch unauffällig) wird die Ko-Testung nach etwa 12 Monaten wiederholt; eine sofortige Kolposkopie allein wegen dieses diskordanten Ergebnisses ist nicht vorgesehen. Bei persistierenden Auffälligkeiten folgt die Überweisung/Abklärung (Kolposkopie).",
+      "expected_evidence_pages": [
+        [
+          84,
+          84
+        ],
+        [
+          84,
+          84
+        ]
+      ],
+      "retrieval_method": "hybrid",
+      "top_3_chunk_ids": [
+        "cea29a55334a4482",
+        "26b0047cd190a07a",
+        "12336a309c6ffd11"
+      ],
+      "top_5_chunk_ids": [
+        "cea29a55334a4482",
+        "26b0047cd190a07a",
+        "12336a309c6ffd11",
+        "4c6a82a2360c175b",
+        "d37d02f97cca0f62"
+      ],
+      "top_3_hit": false,
+      "top_5_hit": false,
+      "top_scores": [
+        0.8868699951909527,
+        0.8892011568258488,
+        0.8839163922308155,
+        0.8853041657485065,
+        0.8832768989074238
+      ]
+    },
+    {
+      "question_id": 4,
+      "question": "Ab welchem Alter beginnt das organisierte Zervixkarzinom-Screening in Deutschland?",
+      "expected_type": "answerable_manual",
+      "reference_answer": "Das organisierte Zervixkarzinom-Screening kann ab 25 Jahren beginnen; in Deutschland haben Frauen ab 20 Jahren weiterhin Anspruch auf eine Screeninguntersuchung gemäß Früherkennungsrichtlinie.",
+      "expected_evidence_pages": [
+        [
+          77,
+          77
+        ],
+        [
+          78,
+          78
+        ]
+      ],
+      "retrieval_method": "hybrid",
+      "top_3_chunk_ids": [
+        "a8f8ea09040b7d8e",
+        "74f3bdded6012573",
+        "8e406b8bda24df1e"
+      ],
+      "top_5_chunk_ids": [
+        "a8f8ea09040b7d8e",
+        "74f3bdded6012573",
+        "8e406b8bda24df1e",
+        "5d7b6c8ed4626bf1",
+        "9d694943fcfe384a"
+      ],
+      "top_3_hit": false,
+      "top_5_hit": true,
+      "top_scores": [
+        0.882570623161046,
+        0.8773910840630543,
+        0.8766021141905218,
+        0.8758377568970674,
+        0.873791791518791
+      ]
+    },
+    {
+      "question_id": 5,
+      "question": "Welche Rolle spielt die HPV-Selbstabnahme (Selbstentnahme) laut Leitlinie, und für welche Gruppe?",
+      "expected_type": "answerable_manual",
+      "reference_answer": "Die HPV-Selbstabnahme (Selbstabstrich) soll Frauen vorbehalten bleiben, die sich nicht an der Krebsvorsorgeuntersuchung beteiligen (Non-Responderinnen).",
+      "expected_evidence_pages": [
+        [
+          130,
+          130
+        ],
+        [
+          129,
+          129
+        ]
+      ],
+      "retrieval_method": "hybrid",
+      "top_3_chunk_ids": [
+        "2ca98562f13794e0",
+        "66645da84e5ff81c",
+        "d718be10f4e38ea1"
+      ],
+      "top_5_chunk_ids": [
+        "2ca98562f13794e0",
+        "66645da84e5ff81c",
+        "d718be10f4e38ea1",
+        "a0b31a6294946725",
+        "0066f5bf13cdeded"
+      ],
+      "top_3_hit": true,
+      "top_5_hit": true,
+      "top_scores": [
+        0.8755946085003575,
+        0.8964151232569151,
+        0.8728524362301979,
+        0.8743529559297425,
+        0.895522622709197
+      ]
+    },
+    {
+      "question_id": 6,
+      "question": "Welche HPV-Typen sind für die Mehrzahl der Zervixkarzinome verantwortlich?",
+      "expected_type": "answerable_manual",
+      "reference_answer": "HPV-Typen 16 und 18 sind allein bereits für etwa 70% aller Zervixkarzinome verantwortlich.",
+      "expected_evidence_pages": [
+        [
+          28,
+          28
+        ],
+        [
+          38,
+          38
+        ]
+      ],
+      "retrieval_method": "hybrid",
+      "top_3_chunk_ids": [
+        "03b42ee45c66940f",
+        "628e538926a08431",
+        "73a24450d1f0552a"
+      ],
+      "top_5_chunk_ids": [
+        "03b42ee45c66940f",
+        "628e538926a08431",
+        "73a24450d1f0552a",
+        "2ca98562f13794e0",
+        "4b0518a5fa5c78c5"
+      ],
+      "top_3_hit": true,
+      "top_5_hit": true,
+      "top_scores": [
+        0.9203943381565398,
+        0.909311274370726,
+        0.9168345789289821,
+        0.8965176641036526,
+        0.9032216772116756
+      ]
+    },
+    {
+      "question_id": 7,
+      "question": "Was ist der Unterschied zwischen einer zytologiebasierten und einer HPV-basierten Screening-Strategie?",
+      "expected_type": "answerable_manual",
+      "reference_answer": "Beim HPV-basierten Screening werden in der ersten Runde mehr CIN 3+ gefunden als mit Zytologie; in der zweiten Runde findet die alleinige Zytologie dann relativ mehr CIN 3+, was für eine Schutzwirkung des HPV-Screenings sprechen kann. Die Leitlinie vergleicht alleiniges bzw. kombiniertes HPV-Screening mit dem zytologischen Screening.",
+      "expected_evidence_pages": [
+        [
+          63,
+          63
+        ],
+        [
+          63,
+          63
+        ]
+      ],
+      "retrieval_method": "hybrid",
+      "top_3_chunk_ids": [
+        "93db82abb839642f",
+        "fb1ef37a370728fb",
+        "9d3751764a00c576"
+      ],
+      "top_5_chunk_ids": [
+        "93db82abb839642f",
+        "fb1ef37a370728fb",
+        "9d3751764a00c576",
+        "b5b949fbc061e79b",
+        "deb1d57d4a44232f"
+      ],
+      "top_3_hit": false,
+      "top_5_hit": false,
+      "top_scores": [
+        0.8858059995722105,
+        0.8863636406670339,
+        0.8878226963931646,
+        0.8788869652244531,
+        0.8812310223337427
+      ]
+    },
+    {
+      "question_id": 8,
+      "question": "Welche Empfehlung gibt die Leitlinie zur Kolposkopie bei auffälligem Befund?",
+      "expected_type": "answerable_manual",
+      "reference_answer": "Bei zytologischem Verdacht auf leichte Dysplasie (Pap IIID1 / LSIL) sollte eine Abklärung mittels HR-HPV-Test in 6 Monaten erfolgen; ist dieser positiv, sollte eine kolposkopische Abklärung innerhalb von 3 Monaten erfolgen.",
+      "expected_evidence_pages": [
+        [
+          98,
+          98
+        ]
+      ],
+      "retrieval_method": "hybrid",
+      "top_3_chunk_ids": [
+        "63a7e43cf6999618",
+        "eca4bbac32a5032e",
+        "b8ff46bb3677934b"
+      ],
+      "top_5_chunk_ids": [
+        "63a7e43cf6999618",
+        "eca4bbac32a5032e",
+        "b8ff46bb3677934b",
+        "a1556caee920700c",
+        "0625a9a08cf58881"
+      ],
+      "top_3_hit": false,
+      "top_5_hit": false,
+      "top_scores": [
+        0.8694548725111365,
+        0.8727156843194439,
+        0.8457757365704405,
+        0.8553757360399565,
+        0.8638179937238712
+      ]
+    },
+    {
+      "question_id": 9,
+      "question": "Welche Bedeutung hat die HPV-Impfung im Kontext der Prävention laut Leitlinie?",
+      "expected_type": "answerable_manual",
+      "reference_answer": "Die HPV-Impfung ist die zentrale Maßnahme der primären Prävention des Zervixkarzinoms; die STIKO empfiehlt die Impfung der Mädchen (empfohlenes Impfalter u. a. ab 9 Jahren), ergänzt durch die S3-Leitlinie zur Impfprävention HPV-assoziierter Neoplasien.",
+      "expected_evidence_pages": [
+        [
+          42,
+          42
+        ],
+        [
+          42,
+          42
+        ],
+        [
+          49,
+          49
+        ]
+      ],
+      "retrieval_method": "hybrid",
+      "top_3_chunk_ids": [
+        "28b63cd664eace78",
+        "a7bfb59d11c32dc1",
+        "abc111ea58127889"
+      ],
+      "top_5_chunk_ids": [
+        "28b63cd664eace78",
+        "a7bfb59d11c32dc1",
+        "abc111ea58127889",
+        "f7112e5e0b142f58",
+        "d0b572c3500bcb18"
+      ],
+      "top_3_hit": true,
+      "top_5_hit": true,
+      "top_scores": [
+        0.8860300588237573,
+        0.8774995759901174,
+        0.887002025329251,
+        0.8903310195120108,
+        0.87607847530236
+      ]
+    }
+  ]
+}

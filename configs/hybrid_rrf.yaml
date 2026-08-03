@@ -1,0 +1,62 @@
+# Experiment config: dense + BM25 + RRF (k=60).
+# Differs from configs/default.yaml only in retrieval.method.
+# Outputs belong under results/hybrid_rrf/.
+
+project:
+  seed: 42
+  language: de
+  offline: false
+
+corpus:
+  document_id: awmf-015-027ol
+  title: "S3-Leitlinie: Prävention des Zervixkarzinoms"
+  registry_number: "015-027OL"
+  source_url: "https://register.awmf.org/assets/guidelines/015-027OLl_Praevention_Zervixkarzinom_2020-03-verlaengert.pdf"
+  local_path: artifacts/corpus/awmf_015_027ol.pdf
+
+chunking:
+  target_tokens: 400
+  overlap_tokens: 80
+  min_tokens: 40
+  max_tokens: 470
+  model_max_tokens: 512
+  include_section_in_embedding: true
+
+embedding:
+  model_name: intfloat/multilingual-e5-base
+  batch_size: 32
+  normalize: true
+  device: auto
+
+vector_store:
+  path: artifacts/qdrant
+  collection: clinical_guideline_chunks
+  distance: cosine
+
+retrieval:
+  method: hybrid
+  dense_candidates: 20
+  lexical_candidates: 20
+  final_top_k: 5
+  rrf_k: 60
+  reranker_model: null
+
+support:
+  top_score_threshold: 0.863  # same as dense baseline
+  minimum_supported_chunks: 1
+  use_local_verifier: true
+  refusal_text: "Diese Frage kann anhand der vorliegenden Leitlinie nicht beantwortet werden."
+
+generation:
+  model_name: Qwen/Qwen2.5-3B-Instruct
+  device: auto
+  max_new_tokens: 256
+  do_sample: false
+  temperature: 0.0
+
+evaluation:
+  questions_path: evaluation/questions.yaml
+  gold_path: evaluation/gold_evidence.yaml
+  calibration_path: evaluation/calibration_questions.yaml
+  output_dir: results/hybrid_rrf
+  manual_answer_judgment: true

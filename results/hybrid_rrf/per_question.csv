@@ -1,0 +1,10 @@
+question_id,expected_type,top_3_hit,top_5_hit,system_status,citation_valid,manual_answer_correct,manual_grounded,refusal_correct,support_score,latency_ms
+1,answerable_gold,True,True,,,,,,,
+2,answerable_gold,True,True,,,,,,,
+3,answerable_gold,False,False,,,,,,,
+4,answerable_manual,False,True,,,,,,,
+5,answerable_manual,True,True,,,,,,,
+6,answerable_manual,True,True,,,,,,,
+7,answerable_manual,False,False,,,,,,,
+8,answerable_manual,False,False,,,,,,,
+9,answerable_manual,True,True,,,,,,,

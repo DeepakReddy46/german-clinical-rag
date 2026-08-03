@@ -216,3 +216,14 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local RAG artifacts 
+artifacts/corpus/*.pdf
+artifacts/qdrant/
+artifacts/models/
+artifacts/index/
+artifacts/extraction/*.jsonl
+.huggingface/
+models/
+*.gguf
+*.safetensors

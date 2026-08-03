@@ -1,0 +1,62 @@
+{
+  "extraction_version": "1.1.0",
+  "page_count": 240,
+  "empty_pages": [],
+  "empty_page_count": 0,
+  "total_characters": 678199,
+  "median_characters_per_page": 2770.5,
+  "suspicious_low_text_pages": [
+    {
+      "page": 1,
+      "chars": 122
+    },
+    {
+      "page": 74,
+      "chars": 410
+    },
+    {
+      "page": 231,
+      "chars": 254
+    },
+    {
+      "page": 232,
+      "chars": 280
+    },
+    {
+      "page": 240,
+      "chars": 329
+    }
+  ],
+  "sampled_page_lines": [
+    {
+      "page": 1,
+      "first_line": "S3-Leitlinie",
+      "last_line": "publiziert bei:",
+      "heading_count": 0
+    },
+    {
+      "page": 61,
+      "first_line": "7.1 Geeignete HPV Testverfahren",
+      "last_line": "järigen Intervallen vorhanden [202]",
+      "heading_count": 1
+    },
+    {
+      "page": 121,
+      "first_line": "12.6 Ist ein organisiertes Screeningverfahren besser geeignet als ein opportunistisches?",
+      "last_line": "2001-2004",
+      "heading_count": 2
+    },
+    {
+      "page": 181,
+      "first_line": "19.4 Evidenzbasierte Entscheidungsanalyse",
+      "last_line": "folgende Szenarien untersucht: vollständige Teilnahme aller Frauen bei jedem",
+      "heading_count": 1
+    },
+    {
+      "page": 240,
+      "first_line": "Die AWMF erfasst und publiziert die Leitlinien der Fachgesellschaften mit",
+      "last_line": "Autorisiert für elektronische Publikation: AWMF online",
+      "heading_count": 0
+    }
+  ]
+}
